@@ -1,5 +1,9 @@
 # Downrange
 
+<img src="app/static/icon-192.png" alt="Downrange logo" width="96">
+
+[Install](#installation-and-data) · [Viewing and notifications](#viewing-and-notifications) · [Unraid guide](docs/UNRAID.md)
+
 **The launch isn't local. The view might be.**
 
 A self-hosted launch-viewing planner with customizable locations, observer-local sky playback, time-based viewing windows, source provenance and browser notifications. **1.0.0-alpha.1** is the first consolidated alpha milestone, not a claim of production forecasting accuracy. Check [the release record](docs/RELEASE-1.0-ALPHA.md) and Actions for publication status.
